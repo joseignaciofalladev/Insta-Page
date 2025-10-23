@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>StreamGram — Instagram Clone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- TOPBAR -->
+<header class="topbar">
+<div class="brand">
+<div class="logo">📸</div>
+<h1>StreamGram</h1>
+</div>
+
+
+<div class="search">
+<input id="searchInput" placeholder="Buscar usuarios o captions..." />
+</div>
+
+
+<nav class="nav">
+<button id="homeBtn" title="Inicio">🏠</button>
+<button id="exploreBtn" title="Explorar">🔎</button>
+<button id="newPostBtn" title="Nuevo post">✚</button>
+<button id="likesBtn" title="Notificaciones">❤</button>
+<button id="profileBtn" title="Mi perfil"><img id="meAvatar" class="avatar-sm" src="" alt="avatar"></button>
+</nav>
+</header>
+
+
+<!-- APP LAYOUT -->
+<div class="app">
+<aside class="sidebar">
+<section class="profile-card" id="profileCard">
+<!-- perfil rápido -->
+</section>
+
+
+<section class="suggestions">
+<h4>Sugerencias</h4>
+<ul id="suggestionsList"></ul>
+</section>
+</aside>
+
+
+<main class="main">
+<!-- STORIES -->
+<div class="stories" id="stories"></div>
+
+
+<!-- FEED -->
+<div id="feed" class="feed" tabindex="0"></div>
+
+
+</main>
+</div>
+
+
+<!-- NEW POST MODAL -->
+<div id="newPostModal" class="modal hidden">
+<div class="modal-panel">
+<header>
+<h3>Crear nuevo post</h3>
+<button id="closeNewPost">✖</button>
+</header>
+<div class="upload-area" id="uploadArea">
+<input id="fileInput" type="file" accept="image/*" />
+<p>Arrastra una imagen aquí o haz click para seleccionar</p>
+<img id="previewImg" class="preview hidden" alt="preview">
+</div>
+<input id="captionInput" placeholder="Escribe un pie de foto..." />
+<div class="modal-actions">
+<button id="publishBtn" class="primary">Publicar</button>
+<button id="cancelPublish">Cancelar</button>
+</div>
+</div>
+</div>
+
+
+<!-- POST DETAIL / COMMENTS MODAL -->
+<div id="postModal" class="modal hidden">
+<div class="modal-panel wide">
+<button id="closePostModal" class="close-big">✖</button>
+<div class="post-detail">
+<div class="post-media">
+<img id="detailImage" src="" alt="post image">
+</div>
+<div class="post-meta">
+<div id="detailHeader" class="post-header"></div>
+<div id="detailCaption" class="detail-caption"></div>
+<div id="detailComments" class="comments-list"></div>
+<div class="comment-box">
+<input id="commentInput" placeholder="Añadir un comentario..." />
+<button id="sendCommentBtn">Publicar</button>
+</div>
+</div>
+</div>
+</div>
+</html>
